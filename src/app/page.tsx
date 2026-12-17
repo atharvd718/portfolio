@@ -1,6 +1,7 @@
 import Hero from "@/components/sections/Hero/Hero";
 import Workflow from "@/components/sections/Workflow/Workflow";
 import About from "@/components/sections/About/About";
+import OrbitalSection from "@/components/sections/Orbital/OrbitalSection";
 import Skills from "@/components/sections/Skills/Skills";
 import Projects from "@/components/sections/Projects/Projects";
 import Experience from "@/components/sections/Experience/Experience";
@@ -14,6 +15,7 @@ export default function Home() {
       <Hero />
       <Workflow />
       <About />
+      <OrbitalSection />
       <Skills />
       <Projects />
       <Experience />
